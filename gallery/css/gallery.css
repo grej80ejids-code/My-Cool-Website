@@ -1,0 +1,54 @@
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-image: url(/gallery/images/bg.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: scroll;
+    color: white;
+}
+.toppos{
+    position: relative;
+    left: 15%;
+    width: 70%;
+    background-color: rgba(29, 29, 128, 0.212);
+    color: white;
+    text-align: center;
+    border: 5px ridge rgb(255, 255, 255);
+}
+.cenpos1{
+    position: relative;
+    left: 15%;
+    width: 70%;
+    margin-top: 5%;
+    padding: 1px;
+    background-color: rgba(58, 58, 77);
+    color: white;
+    text-align: center;
+    border-radius: 25px 25px 0 0;
+    border: 3px ridge white;
+}
+.cenpos2{
+    position: relative;
+    left: 15%;
+    width: 70%;
+    padding: 1px;
+    background-color: rgba(37, 37, 44, 0.50);
+    color: white;
+    text-align: center;
+    border: 3px ridge white;
+}
+.cenpos3{
+    position: relative;
+    left: 15%;
+    width: 70%;
+    padding: 1px;
+    background-color: rgba(78, 78, 105, 0.5);
+    color: white;
+    text-align: center;
+    border: 3px ridge white;
+}
+a{
+    text-decoration: none;
+    color: yellow;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}

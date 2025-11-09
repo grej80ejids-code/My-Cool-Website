@@ -1,0 +1,64 @@
+body{
+    background-image:url(/images/wholesomejak.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment:scroll;
+}
+.img_center
+{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+.img_deg
+{
+    width: 10%;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    
+}
+.button
+{
+    background-color: aliceblue;
+    padding: 5%;
+    font-size: 30px;
+    text-align: center;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.pos_cen
+{
+    position:absolute;
+    width: 70%;
+    left: 10%;
+    top: 55%;
+    background-color: rgba(0, 0, 0, 0.733);
+    padding: 5%;
+    color:aliceblue;
+    font-family: Comic Sans MS;
+}
+.pos_mainTitle
+{
+    position:absolute;
+    font-size: 50px;
+    font-family:'Times New Roman', Times, serif;
+    left: 15%;
+    background-color: rgba(0, 0, 0, 0.733);
+    
+}
+.pos_sticky
+{
+    position: sticky;
+    display: block;
+    margin: auto;
+    top: 5px;
+    text-align: center;
+    background-color: rgb(110, 224, 157);
+    padding: 15px;
+    border: 5px solid rgb(15, 102, 59);
+}
+
+a{
+    text-decoration: none;
+    color: rgb(12, 0, 121);
+}
